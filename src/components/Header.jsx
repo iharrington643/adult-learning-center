@@ -1,14 +1,19 @@
-import { cai } from "../assets";
+import cai from "../assets/cai.png";
 
 const Header = () => {
     return (
-        <div className="fixed top-0 z-50 bg-n-8/90 
+        <div className="fixed top-0 w-full z-50 bg-n-8/90 
         backdrop-blur-sm border-b border-n-6 lg:bg-n-8/90
         lg:backdrop-blur-sm">
-            <div className= "flex items-center px-5 lg:px-7.5 xl:px-10 max-lg:py-4"></div>
-            <a>
-                <img src={cai} />
-            </a>
+            <div className= "flex items-center px-2 lg:px-4 xl:px-5 max-lg:py-2">
+                <a className="flex items-center gap-1 xl:mr-8" href="#hero">
+                    <img src={cai} width={90} height={40} 
+                    alt="Adult Learning Center" />
+                    <span className="text-lg font-grotesk-bold  text-n-6 whitespace-nowrap">
+                        Adult Learning Center
+                    </span>
+                </a>
+            </div>
         </div>
     ); 
 };
