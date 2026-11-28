@@ -9,10 +9,14 @@ const Header = () => {
                 <a className="flex items-center gap-1 xl:mr-8" href="#hero">
                     <img src={cai} width={90} height={40} 
                     alt="Adult Learning Center" />
-                    <span className="text-lg font-grotesk-bold  text-n-6 whitespace-nowrap">
+                    <span className="text-lg font-ubuntu font-bold tracking-wide text-n-6 whitespace-nowrap">
                         Adult Learning Center
                     </span>
                 </a>
+
+                <nav className="">
+                    
+                </nav>
             </div>
         </div>
     ); 
