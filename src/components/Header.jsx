@@ -12,7 +12,7 @@ const Header = () => {
         lg:backdrop-blur-sm">
             <div className= "flex items-center h-16 px-2 lg:px-4 xl:px-5">
                 <a className="flex items-center gap-1 xl:mr-8" href="#home">
-                    <img src={cai} width={80} height={40} 
+                    <img src={cai} width={70} height={40} 
                     alt="Adult Learning Center" />
                     <span className="text-lg font-ubuntu font-bold tracking-wide text-n-6 whitespace-nowrap">
                         Adult Learning Center
@@ -21,7 +21,7 @@ const Header = () => {
 
                 <nav className="hidden min-[1060px]:flex static ml-auto bg-transparent">
                     <div className="relative z-2 flex flex-row items-center justify-between ml-0
-                    gap-[1.5rem] lg:flex-row ">
+                    gap-[1.25rem] lg:flex-row ">
                         {navigation.map((item) => (
                             <a key={item.id} href={item.url}
                             className={`block relative whitespace-nowrap font-ubuntu font-bold text-sm
@@ -33,7 +33,7 @@ const Header = () => {
                             </a>
                         ))}
 
-                        <Button className="hidden min-[1060px]:block mr-1 
+                        <Button className="hidden min-[1060px]:block mr-2 
                         transition-colors whitespace-nowrap text-n-1 hover:text-n-1">
                             Language
                         </Button>

@@ -1,4 +1,4 @@
-const ButtonSvg = (white) => (
+const ButtonSvg = (white, hover=false) => (
   <>
     <svg
       className="absolute top-0 left-0"
