@@ -133,7 +133,7 @@
   }
 
   .button {
-    @apply font-ubuntu text-sm font-bold;
+    @apply font-ubuntu text-sm font-mono;
   }
 }
 

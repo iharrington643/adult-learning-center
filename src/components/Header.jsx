@@ -33,8 +33,8 @@ const Header = () => {
                             </a>
                         ))}
 
-                        <Button className="hidden min-[1060px]:block mr-8text-n-6 
-                        transition-colors whitespace-nowrap hover:text-n-1">
+                        <Button className="hidden min-[1060px]:block mr-1 
+                        transition-colors whitespace-nowrap text-n-1 hover:text-n-1">
                             Language
                         </Button>
                     </div>

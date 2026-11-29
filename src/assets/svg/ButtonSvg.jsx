@@ -8,9 +8,9 @@ const ButtonSvg = (white) => (
       preserveAspectRatio="none"
     >
       <path
-        fill={white ? "white" : "none"}
+        fill={white ? "white" : "#FC9C42"}
         stroke="white" // mentioned in ButtonGradient.jsx
-        strokeWidth="2"
+        strokeWidth="3"
         d="M21,43.00005 L8.11111,43.00005 C4.18375,43.00005 1,39.58105 1,35.36365 L1,8.63637 C1,4.41892 4.18375,1 8.11111,1 L21,1"
       />
     </svg>
@@ -32,16 +32,16 @@ const ButtonSvg = (white) => (
         />
       ) : (
         <>
-          <polygon
-            fill="white" // mentioned in ButtonGradient.jsx
-            fillRule="nonzero"
-            points="100 42 100 44 0 44 0 42"
-          />
-          <polygon
-            fill="white" // mentioned in ButtonGradient.jsx
-            fillRule="nonzero"
-            points="100 0 100 2 0 2 0 0"
-          />
+            <rect
+                x="0"
+                y="0"
+                width="100"
+                height="44"
+                fill="#FC9C42"
+            />
+
+            <rect x="0" y="0" width="100" height="2.5" fill="white" />
+            <rect x="0" y="41.5" width="100" height="2.5" fill="white" />
         </>
       )}
     </svg>
@@ -53,9 +53,9 @@ const ButtonSvg = (white) => (
       preserveAspectRatio="none"
     >
       <path
-        fill={white ? "white" : "none"}
+        fill={white ? "white" : "#FC9C42"}
         stroke="white" // mentioned in ButtonGradient.jsx
-        strokeWidth="2"
+        strokeWidth="3"
         d="M0,43.00005 L5.028,43.00005 L12.24,43.00005 C16.526,43.00005 20,39.58105 20,35.36365 L20,16.85855 C20,14.59295 18.978,12.44425 17.209,10.99335 L7.187,2.77111 C5.792,1.62675 4.034,1 2.217,1 L0,1"
       />
     </svg>
