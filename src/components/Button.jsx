@@ -3,8 +3,8 @@ import ButtonSvg from "../assets/svg/ButtonSvg";
 
 const Button = ({ className, href, onClick, children, px }) => {
     const classes = `button relative inline-flex 
-    items-center justify-center h-11 transition-colors 
-    hover:text-color-1 ${px || 'px-7'} ${className || ''}`;
+    items-center justify-center bg-h-[52px] transition-colors 
+    hover:text-color-1 ${px || 'px-5'} ${className || ''}`;
     
     const spanClasses = "relative z-10";
 
