@@ -133,7 +133,7 @@
   }
 
   .button {
-    @apply font-code text-xs font-bold uppercase tracking-wider;
+    @apply font-ubuntu text-sm font-bold;
   }
 }
 
