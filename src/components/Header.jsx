@@ -8,7 +8,7 @@ const Header = () => {
     
     return (
         <div className="fixed top-0 left-0 w-full z-50 bg-n-8/90 
-        backdrop-blur-sm border-b border-n-6 lg:bg-n-8/90
+        backdrop-blur-sm border-b-3 border-n-13/50 lg:bg-n-8/90
         lg:backdrop-blur-sm">
             <div className= "flex items-center h-16 px-2 lg:px-4 xl:px-5">
                 <a className="flex items-center gap-1 xl:mr-8" href="#home">
@@ -24,17 +24,17 @@ const Header = () => {
                     gap-[1.25rem] lg:flex-row ">
                         {navigation.map((item) => (
                             <a key={item.id} href={item.url}
-                            className={`block relative whitespace-nowrap font-sora font-bold text-sm
+                            className={`block relative whitespace-nowrap font-sora font-bold text-[19px]
                             transition-colors ${item.onlyMobile ? 'min-[1060px]:hidden' : ""} 
-                            py-6 md:py-8 lg:-mr-0.25 lg:text-xs lg:font-semibold
-                            ${item.url === pathName.hash ? "text-n-1" : 
-                            "text-n-6 hover:text-n-1"}`}>
+                            py-6 md:py-8 lg:-mr-0.25
+                            ${item.url === pathName.hash ? "text-n-1 text-shadow-2xs text-shadow-n-6/50" : 
+                            "text-n-6 hover:text-n-1 hover:text-shadow-2xs hover:text-shadow-n-6/50"}`}>
                                 {item.title}
                             </a>
                         ))}
 
                         <Button className="hidden min-[1060px]:block mr-2 
-                        transition-colors whitespace-nowrap text-n-1 hover:text-n-1">
+                        transition-colors text-shadow-2xs text-shadow-n-6/50 whitespace-nowrap text-[19px] text-n-1 hover:text-n-1">
                             Language
                         </Button>
                     </div>
