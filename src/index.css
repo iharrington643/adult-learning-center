@@ -133,7 +133,7 @@
   }
 
   .button {
-    @apply font-ubuntu text-sm font-bold tracking-wide;
+    @apply font-sans text-sm font-bold;
   }
 }
 

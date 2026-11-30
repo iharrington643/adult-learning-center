@@ -14,7 +14,7 @@ const Header = () => {
                 <a className="flex items-center gap-1 xl:mr-8" href="#home">
                     <img src={cai} width={70} height={40} 
                     alt="Adult Learning Center" />
-                    <span className="text-lg font-ubuntu font-bold tracking-wide text-n-6 whitespace-nowrap">
+                    <span className="text-lg font-sora font-bold tracking-wide text-n-6 whitespace-nowrap">
                         Adult Learning Center
                     </span>
                 </a>
@@ -24,7 +24,7 @@ const Header = () => {
                     gap-[1.25rem] lg:flex-row ">
                         {navigation.map((item) => (
                             <a key={item.id} href={item.url}
-                            className={`block relative whitespace-nowrap font-ubuntu font-bold text-sm
+                            className={`block relative whitespace-nowrap font-sora font-bold text-sm
                             transition-colors ${item.onlyMobile ? 'min-[1060px]:hidden' : ""} 
                             py-6 md:py-8 lg:-mr-0.25 lg:text-xs lg:font-semibold
                             ${item.url === pathName.hash ? "text-n-1" : 
