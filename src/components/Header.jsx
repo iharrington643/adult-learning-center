@@ -1,6 +1,7 @@
 import { useLocation } from 'react-router-dom';
 import cai from "../assets/cai.png";
 import { navigation } from "../constants";
+import Dropdown from "./Dropdown";
 import Button from './Button';
 
 const Header = () => {
@@ -33,10 +34,9 @@ const Header = () => {
                             </a>
                         ))}
 
-                        <Button className="hidden min-[1060px]:block mr-2 
-                        transition-colors text-shadow-2xs text-shadow-n-6/50 whitespace-nowrap text-[19px] text-n-1 hover:text-n-1">
-                            Language
-                        </Button>
+                        <div className="content">
+                            <Dropdown buttonText="Language" content={<p>Hello, world!</p>} />
+                        </div>
                     </div>
                 </nav>
             </div>

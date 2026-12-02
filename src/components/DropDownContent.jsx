@@ -1,7 +1,7 @@
 const DropdownContent = () => {
     return (
-        <div>DropdownContent</div>
+        <div className="font-sora font-light text-[19px]">DropdownContent</div>
     );
 };
 
-export default Dropdown;
+export default DropdownContent;
