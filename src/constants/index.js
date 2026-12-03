@@ -19,4 +19,15 @@ export const navigation = [
         title: "Contact",
         url: "#contact",
     },
-]
+];
+
+export const languages = [
+    {
+        id: "0",
+        title: "English",
+    },
+    {
+        id: "1",
+        title: "Spanish",
+    },
+];
