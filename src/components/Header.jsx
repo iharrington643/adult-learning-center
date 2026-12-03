@@ -35,7 +35,7 @@ const Header = () => {
                         ))}
 
                         <div className="content">
-                            <Dropdown buttonText="Language" content={<p>Hello, world!</p>} />
+                            <Dropdown buttonText="Language" content={<p>English</p>} />
                         </div>
                     </div>
                 </nav>
