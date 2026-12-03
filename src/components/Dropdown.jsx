@@ -1,4 +1,5 @@
 import Button from "./Button";
+import { useState } from 'react';
 import DropdownContent from "./DropdownContent";
 
 const Dropdown = ({buttonText, content}) => {
@@ -9,7 +10,7 @@ const Dropdown = ({buttonText, content}) => {
 
     return (
         <div className="relative w-[clamp(150px,calc(150px+((100vw-1060px)/21.5)),190px)]">
-            <Button toggle={toggleDropdown} open={open} className="w-full hidden min-[1060px]:block mr-1 transition-colors text-shadow-2xs
+            <Button onClick={toggleDropdown} className="w-full hidden min-[1060px]:block mr-1 transition-colors text-shadow-2xs
             text-shadow-n-6/50 whitespace-nowrap text-[19px] text-n-1 hover:text-n-1]">
                 {buttonText}
             </Button>
