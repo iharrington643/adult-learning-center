@@ -2,13 +2,18 @@ import Button from "./Button";
 import DropdownContent from "./DropdownContent";
 
 const Dropdown = ({buttonText, content}) => {
+    const [open, setOpen] = useState(false);
+    const toggleDropdown = () => {
+        setOpen(open => !open);
+    };
+
     return (
-        <div>
-            <Button className="hidden min-[1060px]:block mr-2 
-            transition-colors text-shadow-2xs text-shadow-n-6/50 whitespace-nowrap text-[19px] text-n-1 hover:text-n-1">
+        <div className="relative w-[clamp(150px,calc(150px+((100vw-1060px)/21.5)),190px)]">
+            <Button toggle={toggleDropdown} open={open} className="w-full hidden min-[1060px]:block mr-1 transition-colors text-shadow-2xs
+            text-shadow-n-6/50 whitespace-nowrap text-[19px] text-n-1 hover:text-n-1]">
                 {buttonText}
             </Button>
-            <DropdownContent>{content}</DropdownContent>
+            <DropdownContent open={open}>{content}</DropdownContent>
         </div>
     )
 }
