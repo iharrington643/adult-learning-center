@@ -31,3 +31,18 @@ export const languages = [
         title: "Spanish",
     },
 ];
+
+export const slides = [
+    {
+        src: "https://picsum.photos/seed/img1/600/400",
+        alt: "Image 1",
+    },
+    {
+        src: "https://picsum.photos/seed/img2/600/400",
+        alt: "Image 2",
+    },
+    {
+        src: "https://picsum.photos/seed/img3/600/400",
+        alt: "Image 3",
+    },
+];
