@@ -1,5 +1,5 @@
 import Button from "./Button";
-import { useState } from 'react';
+import { useState, useEffect, useRef } from 'react';
 import DropdownContent from "./DropdownContent";
 
 const Dropdown = ({ buttonText, content }) => {
