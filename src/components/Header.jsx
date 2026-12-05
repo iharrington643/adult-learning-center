@@ -8,8 +8,8 @@ const Header = () => {
     const pathName = useLocation();
 
     return (
-        <div className="fixed top-0 left-0 w-full z-50 bg-n-8/90 
-        backdrop-blur-sm border-b-3 border-n-13/50 lg:bg-n-8/90
+        <div className="fixed top-0 left-0 w-full z-50 bg-n-8 
+        backdrop-blur-sm border-b-3 border-n-13/50 lg:bg-n-8
         lg:backdrop-blur-sm">
             <div className="flex items-center h-16 px-2 lg:px-4 xl:px-5">
                 <a className="flex items-center gap-1 xl:mr-8" href="#home">
