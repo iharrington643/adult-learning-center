@@ -15,8 +15,12 @@ const Dropdown = ({ buttonText, content }) => {
             if (dropdownRef.current && !dropdownRef.current.contains(event.target)) {
                 setOpen(false);
             }
+        };
 
-            document.addEventListener("click", handler);
+        document.addEventListener("click", handler);
+
+        return () => {
+            document.removeEventListener("click", handler);
         };
     }, [dropdownRef])
 
