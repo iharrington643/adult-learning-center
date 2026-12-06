@@ -34,15 +34,15 @@ export const languages = [
 
 export const slides = [
     {
-        src: "https://picsum.photos/seed/img1/600/400",
+        src: "https://images.unsplash.com/photo-1524178232363-1fb2b075b655?w=700&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
         alt: "Image 1",
     },
     {
-        src: "https://picsum.photos/seed/img2/600/400",
+        src: "https://images.unsplash.com/photo-1582213782179-e0d53f98f2ca?q=80&w=2340&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
         alt: "Image 2",
     },
     {
-        src: "https://picsum.photos/seed/img3/600/400",
+        src: "https://images.unsplash.com/photo-1769794371007-9bf419217727?w=700&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
         alt: "Image 3",
     },
 ];
