@@ -25,7 +25,7 @@ const Dropdown = ({ buttonText, content }) => {
     }, [dropdownRef])
 
     return (
-        <div className="relative w-[clamp(150px,calc(150px+((100vw-1060px)/21.5)),190px)]" ref={dropdownRef}>
+        <div className="relative mr-2 w-[clamp(150px,calc(150px+((100vw-1060px)/21.5)),190px)]" ref={dropdownRef}>
             <Button onClick={toggleDropdown} className="w-full hidden min-[1060px]:block mr-1 transition-colors text-shadow-2xs
             text-shadow-n-6/50 whitespace-nowrap text-[19px] text-n-1 hover:text-n-1]">
                 {buttonText}
