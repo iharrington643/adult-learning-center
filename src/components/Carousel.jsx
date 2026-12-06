@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useState, useEffect } from "react";
 import { BsArrowLeftCircleFill, BsArrowRightCircleFill } from "react-icons/bs";
 
 const Carousel = ({ data }) => {
@@ -12,9 +12,17 @@ const Carousel = ({ data }) => {
         setSlide(slide === 0 ? data.length - 1 : slide - 1);
     }
 
+    useEffect(() => {
+        const interval = setInterval(() => {
+            setSlide(current => current === data.length - 1 ? 0 : current + 1);
+        }, 5000);
+
+        return () => clearInterval(interval);
+    }, []);
+
     return (
         <div className="relative flex justify-center items-center w-full h-auto bg-gray-200">
-            <div className="relative h-[clamp(340px,35vw,500px)] w-[clamp(500px,60vw,800px)] overflow-hidden">
+            <div className="relative h-[clamp(340px,35vw,500px)] w-[min(100%,800px)] overflow-hidden">
                 {data.map((item, idx) => {
                     return <img src={item.src} alt={item.alt} key={idx}
                         className={`absolute inset-0 w-full h-full object-cover ${slide === idx ? "opacity-100 blur-0" : "opacity-0 blur-sm"}
