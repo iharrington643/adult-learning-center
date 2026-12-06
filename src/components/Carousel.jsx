@@ -15,7 +15,7 @@ const Carousel = ({ data }) => {
     useEffect(() => {
         const interval = setInterval(() => {
             setSlide(current => current === data.length - 1 ? 0 : current + 1);
-        }, 5000);
+        }, 10000);
 
         return () => clearInterval(interval);
     }, []);
