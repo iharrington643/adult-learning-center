@@ -5,27 +5,31 @@ const Carousel = ({ data }) => {
     const [slide, setSlide] = useState(0);
 
     const nextSlide = () => {
-
+        setSlide(slide === data.length - 1 ? 0 : slide + 1);
     }
 
     const prevSlide = () => {
-
+        setSlide(slide === 0 ? data.length - 1 : slide - 1);
     }
 
     return (
-        <div className="relative flex justify-center items-center w-[600px] h-[400px]">
-            <BsArrowLeftCircleFill className="absolute left-4 w-[2rem] h-[2rem] text-n-1 cursor-pointer" />
-            {data.map((item, idx) => {
-                return <img src={item.src} alt={item.alt} key={idx}
-                    className={`rounded-lg shadow-[0px_0px_7px_#666] w-full h-full shrink-0 ${slide == idx ? "block" : "hidden"}`} />
-            })}
-            <BsArrowRightCircleFill className="absolute right-4 w-[2rem] h-[2rem] text-n-1 cursor-pointer" />
-
-            <span className="flex absolute bottom-4">
-                {data.map((_, idx) => {
-                    return <button key={idx} onClick={null} className={`bg-n-1 h-2 w-2 border-none outline-none rounded-full my-0 mx-[0.2rem] ${slide === idx ? "bg-n-1" : "bg-n-4"}`}></button>
+        <div className="relative flex justify-center items-center w-full h-auto bg-gray-200">
+            <div className="relative h-[clamp(340px,35vw,500px)] w-[clamp(500px,60vw,800px)] overflow-hidden">
+                {data.map((item, idx) => {
+                    return <img src={item.src} alt={item.alt} key={idx}
+                        className={`absolute inset-0 w-full h-full object-cover ${slide === idx ? "opacity-100 blur-0" : "opacity-0 blur-sm"}
+                        transition-all duration-500 ease-in-out`} />
                 })}
-            </span>
+
+                <BsArrowLeftCircleFill className="absolute left-4 top-1/2 -translate-y-1/2 w-[2rem] h-[2rem] text-n-1 cursor-pointer" onClick={prevSlide} />
+                <BsArrowRightCircleFill className="absolute right-4 top-1/2 -translate-y-1/2 w-[2rem] h-[2rem] text-n-1 cursor-pointer" onClick={nextSlide} />
+
+                <span className="flex absolute bottom-4 left-1/2 -translate-x-1/2">
+                    {data.map((_, idx) => {
+                        return <button key={idx} onClick={() => setSlide(idx)} className={`cursor-pointer bg-n-1 h-2 w-2 border-none outline-none rounded-full my-0 mx-[0.2rem] ${slide === idx ? "bg-n-1" : "bg-n-5"}`}></button>
+                    })}
+                </span>
+            </div>
         </div>
     );
 };
