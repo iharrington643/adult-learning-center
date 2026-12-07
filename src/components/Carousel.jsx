@@ -34,7 +34,7 @@ const Carousel = ({ data }) => {
 
                 <span className="flex absolute bottom-4 left-1/2 -translate-x-1/2">
                     {data.map((_, idx) => {
-                        return <button key={idx} onClick={() => setSlide(idx)} className={`cursor-pointer bg-n-1 h-2 w-2 border-none outline-none rounded-full my-0 mx-[0.2rem] ${slide === idx ? "bg-n-1" : "bg-n-5"}`}></button>
+                        return <button key={idx} onClick={() => setSlide(idx)} className={`cursor-pointer h-2 w-2 border-none outline-[0.5px] outline-n-1 rounded-full my-0 mx-[0.2rem] ${slide === idx ? "bg-n-1" : "bg-n-5"}`}></button>
                     })}
                 </span>
             </div>
