@@ -45,4 +45,8 @@ export const slides = [
         src: "https://images.unsplash.com/photo-1769794371007-9bf419217727?w=700&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
         alt: "Image 3",
     },
+    {
+        src: "https://images.unsplash.com/photo-1758873269013-d914addd5d3b?w=1600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
+        alt: "Image 4",
+    },
 ];
