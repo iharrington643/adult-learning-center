@@ -30,7 +30,7 @@ const Dropdown = ({ buttonText, content }) => {
             text-shadow-n-6/50 whitespace-nowrap text-[19px] text-n-1 hover:text-n-1]">
                 {buttonText}
             </Button>
-            <DropdownContent open={open}>{content}</DropdownContent>
+            <DropdownContent open={open} onClick={() => setOpen(false)}>{content}</DropdownContent>
         </div>
     )
 }
