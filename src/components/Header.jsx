@@ -1,4 +1,6 @@
 import { useLocation } from 'react-router-dom';
+import { useTranslation } from "react-i18next";
+
 import cai from "../assets/cai.png";
 import { navigation, languages } from "../constants";
 import Dropdown from "./Dropdown";
@@ -6,6 +8,7 @@ import DropdownItem from "./DropdownItem";
 
 const Header = () => {
     const pathName = useLocation();
+    const { t } = useTranslation();
 
     return (
         <div className="relative w-full z-50 bg-n-8 
@@ -30,15 +33,15 @@ const Header = () => {
                             py-6 md:py-8 lg:-mr-0.25
                             ${item.url === pathName.hash ? "text-n-1 text-shadow-2xs text-shadow-n-6/50" :
                                         "text-n-6 hover:text-n-1 hover:text-shadow-2xs hover:text-shadow-n-6/50"}`}>
-                                {item.title}
+                                {t(`header.${item.key}`)}
                             </a>
                         ))}
 
                         <div className="content">
-                            <Dropdown buttonText="Language" content={<>
+                            <Dropdown buttonText={t("language")} content={<>
                                 {languages.map((item) => (
-                                    <DropdownItem key={item.id}>
-                                        {item.title}
+                                    <DropdownItem id={item.id}>
+                                        {t(`languages.${item.key}`)}
                                     </DropdownItem>
                                 ))}
                             </>

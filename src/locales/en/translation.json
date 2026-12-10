@@ -1,9 +1,13 @@
 {
-    "navbar": {
+    "header": {
         "home": "Home",
-        "aboutUs": "About Us",
+        "about": "About Us",
         "programs": "Programs",
-        "contact": "Contact",
-        "language": "Language"
+        "contact": "Contact"
+    },
+    "language": "Language",
+    "languages": {
+        "en": "English",
+        "es": "Spanish"
     }
 }

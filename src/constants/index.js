@@ -1,22 +1,22 @@
 export const navigation = [
     {
         id: "0",
-        title: "Home",
+        key: "home",
         url: "#home",
     },
     {
         id: "1",
-        title: "About Us",
+        key: "about",
         url: "#about",
     },
     {
         id: "2",
-        title: "Programs",
+        key: "programs",
         url: "#programs",
     },
     {
         id: "3",
-        title: "Contact",
+        key: "contact",
         url: "#contact",
     },
 ];
@@ -24,11 +24,11 @@ export const navigation = [
 export const languages = [
     {
         id: "0",
-        title: "English",
+        key: "en",
     },
     {
         id: "1",
-        title: "Spanish",
+        key: "es",
     },
 ];
 
