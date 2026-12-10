@@ -8,7 +8,7 @@ import DropdownItem from "./DropdownItem";
 
 const Header = () => {
     const pathName = useLocation();
-    const { t } = useTranslation();
+    const { t, i18n } = useTranslation();
 
     return (
         <div className="relative w-full z-50 bg-n-8 
@@ -40,7 +40,7 @@ const Header = () => {
                         <div className="content">
                             <Dropdown buttonText={t("language")} content={<>
                                 {languages.map((item) => (
-                                    <DropdownItem id={item.id}>
+                                    <DropdownItem id={item.id} onClick={() => i18n.changeLanguage(item.key)}>
                                         {t(`languages.${item.key}`)}
                                     </DropdownItem>
                                 ))}
