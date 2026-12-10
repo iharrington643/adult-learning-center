@@ -1,0 +1,9 @@
+{
+    "navbar": {
+        "home": "Home",
+        "aboutUs": "About Us",
+        "programs": "Programs",
+        "contact": "Contact",
+        "language": "Language"
+    }
+}

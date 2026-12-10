@@ -1,0 +1,9 @@
+{
+    "navbar": {
+        "home": "Inicio",
+        "aboutUs": "Quiénes Somos",
+        "programs": "Programas",
+        "contact": "Contacto",
+        "language": "Idioma"
+    }
+}
