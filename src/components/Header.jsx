@@ -14,21 +14,21 @@ const Header = () => {
         <div className="relative w-full z-50 bg-n-8 
         backdrop-blur-sm border-b-3 border-n-13/50 lg:bg-n-8
         lg:backdrop-blur-sm">
-            <div className="flex items-center h-16 px-2 lg:px-4 xl:px-5">
+            <div className="flex items-center h-20 px-2 lg:px-4 xl:px-5">
                 <a className="flex items-center gap-1 xl:mr-8" href="#home">
                     <img src={cai} width={70} height={40}
                         alt="Adult Learning Center" />
-                    <span className="text-lg font-sora font-bold tracking-wide text-n-6 whitespace-nowrap">
+                    <span className="text-2xl font-sora font-bold tracking-wide text-n-6 whitespace-nowrap">
                         Adult Learning Center
                     </span>
                 </a>
 
                 <nav className="hidden min-[1060px]:flex static ml-auto bg-transparent">
                     <div className="relative z-2 flex flex-row items-center justify-between ml-0
-                    gap-[1.25rem] lg:flex-row ">
+                    gap-[1.75rem] lg:flex-row ">
                         {navigation.map((item) => (
                             <a key={item.id} href={item.url}
-                                className={`block relative whitespace-nowrap font-sora font-bold text-[19px]
+                                className={`block relative whitespace-nowrap font-sora font-bold text-lg
                             transition-colors ${item.onlyMobile ? 'min-[1060px]:hidden' : ""} 
                             py-6 md:py-8 lg:-mr-0.25
                             ${item.url === pathName.hash ? "text-n-1 text-shadow-2xs text-shadow-n-6/50" :
