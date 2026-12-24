@@ -22,7 +22,7 @@ const Carousel = ({ data }) => {
 
     return (
         <div className="relative flex justify-center items-center w-full h-auto bg-gray-200">
-            <div className="relative h-[clamp(340px,35vw,500px)] w-[min(100%,800px)] overflow-hidden">
+            <div className="relative h-[clamp(390px,calc(35vw+50px),550px)] w-[min(100%,800px)] overflow-hidden">
                 {data.map((item, idx) => {
                     return <img src={item.src} alt={item.alt} key={idx}
                         className={`absolute inset-0 w-full h-full object-cover ${slide === idx ? "opacity-100 blur-0" : "opacity-0 blur-sm"}
