@@ -9,5 +9,15 @@
     "languages": {
         "en": "English",
         "es": "Spanish"
+    },
+    "hero": {
+        "heading": "Adult Learning Center",
+        "desc": "The Adult Learning Center offers two programs for adult learners: ESOL (English for Speakers of Other Languages) for English Language Learners and High School Equivalency courses for those seeking a high school equivalency credential. We help students learn the skills needed to achieve educational, employment, and professional goals. Our free courses include instruction in digital literacy, career exploration, workforce preparation, and professional development, math and science concepts, civics, critical reading and writing, and evidence-based instructional practices. We also offer individualized college and career advising for all students. In general, we provide students the academic and life skills needed to thrive in future endeavors.",
+        "req": {
+            "caption": "Classes are free. To participate you must:",
+            "req1": "Be a resident of Massachusetts",
+            "req2": "Be 16 years of age or older",
+            "req3": "If under 18, an official withdrawal from your school is needed"
+        }
     }
 }

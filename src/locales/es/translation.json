@@ -9,5 +9,15 @@
     "languages": {
         "en": "Inglés",
         "es": "Español"
+    },
+    "hero": {
+        "heading": "Centro de Aprendizaje para Adultos",
+        "desc": "El Centro de Aprendizaje para Adultos ofrece dos programas para personas adultas: ESOL (inglés para hablantes de otros idiomas), dirigido a quienes están aprendiendo inglés, y cursos de equivalencia de bachillerato, destinados a quienes buscan obtener una certificación equivalente a dicho nivel educativo. Ayudamos a los estudiantes a adquirir las competencias necesarias para alcanzar sus metas educativas, laborales y profesionales. Nuestros cursos gratuitos abarcan áreas como alfabetización digital, exploración profesional, preparación para el mundo laboral, desarrollo profesional, conceptos de matemáticas y ciencias, educación cívica, lectura y escritura crítica, además de emplear prácticas de enseñanza basadas en evidencias. Asimismo, ofrecemos asesoramiento personalizado sobre estudios superiores y trayectoria profesional a todos nuestros estudiantes. En general, proporcionamos a los alumnos las habilidades académicas y para la vida que necesitan para prosperar en sus proyectos futuros.",
+        "req": {
+            "caption": "Las clases son gratuitas. Para participar, debes:",
+            "req1": "Ser residente de Massachusetts",
+            "req2": "Tener 16 años de edad o más",
+            "req3": "Si es menor de 18 años, se requiere una baja oficial de su centro educativo"
+        }
     }
 }
