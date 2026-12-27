@@ -3,7 +3,7 @@ const ButtonSvg = (white) => (
     <svg
       className="absolute top-0 left-0"
       width="21"
-      height="52"
+      height="100%"
       viewBox="0 0 21 44"
       preserveAspectRatio="none"
     >
