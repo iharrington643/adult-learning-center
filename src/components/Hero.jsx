@@ -23,9 +23,13 @@ const Hero = () => {
           </ul>
         </div>
         <div className="leading-loose text-xl w-7/16 h-4/5 pt-1.5 flex flex-col justify-center items-center gap-2">
-            <div className="w-3/4 font-medium tracking-wide text-2xl whitespace-nowrap text-shadow-2xs mb-1">Class Handbooks:</div>
-            <Button height="65px" className="w-3/4 drop-shadow-md text-n-1 min-w-60 text-shadow-n-6/50 whitespace-nowrap text-shadow-2xs">Class Handbook - English</Button>
-            <Button height="65px" className="w-3/4 drop-shadow-md text-n-1 min-w-60 text-shadow-n-6/50 whitespace-nowrap text-shadow-2xs">Class Handbook - Spanish</Button>
+            <div className="w-17/24 font-medium tracking-wide text-2xl whitespace-nowrap text-shadow-2xs mb-1">Class Handbooks:</div>
+            <a className="w-17/24" href="../files/EnglishStudentHandbook.docx" download="English Student Handbook.docx">
+              <Button height="65px" className="w-full drop-shadow-md text-n-1 min-w-60 text-shadow-n-6/50 whitespace-nowrap text-shadow-2xs">Class Handbook - English</Button>
+            </a>
+            <a className="w-17/24" href="../files/SpanishStudentHandbook.docx" download="Spanish Student Handbook.docx">
+              <Button height="65px" className="w-full drop-shadow-md text-n-1 min-w-60 text-shadow-n-6/50 whitespace-nowrap text-shadow-2xs">Class Handbook - Spanish</Button>
+            </a>
         </div>
       </div>
     </div>
