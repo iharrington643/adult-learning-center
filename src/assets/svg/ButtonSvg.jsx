@@ -18,7 +18,7 @@ const ButtonSvg = (white) => (
         className="absolute top-0 left-[21px]"
         style={{
             width: "calc(100% - 42px)",
-            height: "52px",
+            height: "100%",
         }}
         viewBox="0 0 100 44"
         preserveAspectRatio="none"
@@ -48,7 +48,7 @@ const ButtonSvg = (white) => (
     <svg
       className="absolute top-0 right-0"
       width="21"
-      height="52"
+      height="100%"
       viewBox="0 0 21 44"
       preserveAspectRatio="none"
     >
