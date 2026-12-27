@@ -25,9 +25,9 @@ const Hero = () => {
         </div>
         <div className="leading-loose text-xl w-7/16 h-4/5 pt-1.5 flex flex-col justify-center items-center gap-2">
             <div className="w-3/4 font-semibold tracking-wide text-xl whitespace-nowrap text-shadow-2xs mb-1">Student Handbooks:</div>
-            <Button height="65px" onClick={() => downloadFile("/files/EnglishStudentHandbook.docx", "English Student Handbook.docx")} 
+            <Button height="65px" onClick={() => downloadFile(`${import.meta.env.BASE_URL}files/EnglishStudentHandbook.docx`, "English Student Handbook.docx")} 
             className="w-3/4 drop-shadow-md text-n-1 min-w-60 text-shadow-n-6/50 whitespace-nowrap text-shadow-2xs">Student Handbook - English</Button>
-            <Button height="65px" onClick={() => downloadFile("/files/SpanishStudentHandbook.docx", "Spanish Student Handbook.docx")}
+            <Button height="65px" onClick={() => downloadFile(`${import.meta.env.BASE_URL}files/SpanishStudentHandbook.docx`, "Spanish Student Handbook.docx")}
             className="w-3/4 drop-shadow-md text-n-1 min-w-60 text-shadow-n-6/50 whitespace-nowrap text-shadow-2xs">Student Handbook - Spanish</Button>
         </div>
       </div>
