@@ -20,6 +20,11 @@
             "req1": "Be a resident of Massachusetts",
             "req2": "Be 16 years of age or older",
             "req3": "If under 18, an official withdrawal from your school is needed"
+        },
+        "handbooks": {
+            "caption": "Student Handbooks:",
+            "en": "Student Handbook - English",
+            "es": "Student Handbook - Spanish"
         }
     }
 }

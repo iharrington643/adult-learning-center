@@ -20,6 +20,11 @@
             "req1": "Ser residente de Massachusetts",
             "req2": "Tener 16 años de edad o más",
             "req3": "Si es menor de 18 años, se requiere una baja oficial de su centro educativo"
+        },
+        "handbooks": {
+            "caption": "Manuales para Estudiantes:",
+            "en": "Manual para Estudiantes - Inglés",
+            "es": "Manual para Estudiantes - Español"
         }
     }
 }

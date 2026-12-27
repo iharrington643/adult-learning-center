@@ -17,18 +17,18 @@ const Hero = () => {
       <div className="w-[80vw] h-4/5 flex flex-row">
         <div className="leading-loose bg-n-1 shadow-sm text-md w-9/16 h-4/5 border-2 border-n-8 p-8 rounded-lg">
           <span className="font-bold text-xl">{t(`hero.req.caption`)}</span>
-          <ul className="list-[circle] list-outside">
+          <ul className="list-[circle] list-outside pl-6">
             {[1, 2, 3].map((i) => (
               <li key={i} className="font-light">{t(`hero.req.req${i}`)}</li>
             ))}
           </ul>
         </div>
-        <div className="leading-loose text-xl w-7/16 h-4/5 pt-1.5 flex flex-col justify-center items-center gap-2">
-            <div className="w-3/4 font-semibold tracking-wide text-xl whitespace-nowrap text-shadow-2xs mb-1">Student Handbooks:</div>
+        <div className="leading-loose text-xl w-7/16 h-4/5 pt-3 flex flex-col justify-center items-center gap-2">
+            <div className="w-4/5 font-semibold tracking-wide text-xl whitespace-nowrap text-shadow-2xs mb-1">{t(`hero.handbooks.caption`)}</div>
             <Button height="65px" onClick={() => downloadFile(`${import.meta.env.BASE_URL}files/EnglishStudentHandbook.docx`, "English Student Handbook.docx")} 
-            className="w-3/4 drop-shadow-md text-n-1 min-w-60 text-shadow-n-6/50 whitespace-nowrap text-shadow-2xs">Student Handbook - English</Button>
+            className="w-4/5 drop-shadow-md text-n-1 min-w-60 text-shadow-n-6/50 whitespace-nowrap text-shadow-2xs">{t(`hero.handbooks.en`)}</Button>
             <Button height="65px" onClick={() => downloadFile(`${import.meta.env.BASE_URL}files/SpanishStudentHandbook.docx`, "Spanish Student Handbook.docx")}
-            className="w-3/4 drop-shadow-md text-n-1 min-w-60 text-shadow-n-6/50 whitespace-nowrap text-shadow-2xs">Student Handbook - Spanish</Button>
+            className="w-4/5 drop-shadow-md text-n-1 min-w-60 text-shadow-n-6/50 whitespace-nowrap text-shadow-2xs">{t(`hero.handbooks.es`)}</Button>
         </div>
       </div>
     </div>
