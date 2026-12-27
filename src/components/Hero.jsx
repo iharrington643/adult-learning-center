@@ -8,7 +8,10 @@ const Hero = () => {
 
   return (
     <div className="h-auto w-full bg-n-1 border-t-8 border-n-8 pt-25 pb-25 flex items-center flex-col gap-6 bg-cover bg-center bg-no-repeat" style={{ backgroundImage: `url(${homebg})` }}>
-      <div className="text-[50px] tracking-tight text-shadow-xs text-shadow-n-6/50 text-n-6 font-medium tracking-wide">Adult Learning Center</div>
+      <div className="text-[50px] text-center tracking-tight text-shadow-lg text-shadow-n-6/30 text-n-6 font-medium tracking-wide [-webkit-text-stroke:6px_white] [paint-order:stroke_fill]">
+      Adult Learning Center
+      </div>
+      <div className="-mt-4 mb-4 h-1 w-[35vw] rounded-full bg-n-8 shadow-[0_0_8px_1px_rgba(var(--n-8))]" />
       <div className="space-y-4 leading-relaxed bg-n-1 shadow-sm text-md w-[80vw] h-4/5 border-2 border-n-12 p-8 font-extralight rounded-lg">
         {Object.values(t("hero.desc", { returnObjects: true })).map((item, index) => (
           <p key="index">{item}</p>
