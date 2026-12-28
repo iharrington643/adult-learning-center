@@ -12,7 +12,7 @@ const Programs = () => {
         </div>
         <div className="-mt-4 mb-4 h-1 w-[15vw] rounded-full bg-n-8 shadow-[0_0_8px_1px_rgba(var(--n-8))]" />
         
-        <div className="w-full h-auto flex flex-row gap-6 pl-20 pr-20">
+        <div className="w-full h-auto flex flex-row gap-10 pl-[8vw] pr-[8vw]">
             {programTiles.map((item) => (
                 <ProgramTile title={t(`programs.programTiles.${item.key}.title`)} image={item.src} text={t(`programs.programTiles.${item.key}.text`)}>
                 </ProgramTile>
