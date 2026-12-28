@@ -28,6 +28,21 @@
         }
     },
     "programs": {
-        "caption": "Programs"
+        "caption": "Programs",
+        "programTiles": {
+            "buttonText": "See More",
+            "tile1": {
+                "title": "ESOL Program",
+                "text": "The Adult Learning Center offers 4 levels of ESOL courses focused on verbal communication, reading, and writing in English. Students acquire knowledge about workforce preparation, digital literacy, and civic education."
+            },
+            "tile2": {
+                "title": "GED/Hi-Set Program",
+                "text": "This program helps students earn their High School Equivalency credential. We provide a well-rounded education with a focus on mathematical reasoning, critical reading and writing skills, scientific concepts, civic education, and career/college exploration."
+            },
+            "tile3": {
+                "title": "ESOL & Welding Program",
+                "text": "This 16-week course, in partnership with Whittier Regional Technical Vocational High School, trains students in welding and provides contextualized ESOL instruction preparing English language learners for successful future employment in the welding industry."
+            }
+        }
      }
 }

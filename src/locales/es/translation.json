@@ -28,6 +28,21 @@
         }
     },
     "programs": {
-        "caption": "Programas"
+        "caption": "Programas",
+        "programTiles": {
+            "buttonText": "Ver Más",
+            "tile1": {
+                "title": "Programa de ESOL",
+                "text": "El Centro de Aprendizaje para Adultos ofrece cuatro niveles de cursos de ESOL, todos enfocados en la expresión oral, lectura y escritura en inglés. Los estudiantes adquieren conocimientos sobre preparación laboral, alfabetización digital y educación cívica."
+            },
+            "tile2": {
+                "title": "Programa de GED/Hi-Set",
+                "text": "Este programa ayuda a los estudiantes a obtener su credencial de equivalencia de bachillerato. Ofrecemos una formación integral centrada en el razonamiento matemático, la lectura crítica y las habilidades de escritura, los conceptos científicos, la educación cívica y la exploración de opciones profesionales y universitarias."
+            },
+            "tile3": {
+                "title": "Programa de ESOL & Soldadura",
+                "text": "Este curso de 16 semanas, realizado en colaboración con la Whittier Regional Technical Vocational High School, capacita a los estudiantes en soldadura y ofrece instrucción de ESOL adaptada al contexto, preparando a los alumnos para lograr un empleo exitoso en la industria de la soldadura."
+            }
+        }
     }
 }
