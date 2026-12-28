@@ -1,4 +1,5 @@
 import { useTranslation } from "react-i18next";
+import { programTiles } from "../constants";
 
 const Programs = () => {
   const {t} = useTranslation();
