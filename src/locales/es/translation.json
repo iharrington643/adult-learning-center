@@ -25,9 +25,9 @@
             "caption": "Manuales para Estudiantes:",
             "en": "Manual para Estudiantes - Inglés",
             "es": "Manual para Estudiantes - Español"
-        },
-        "programs": {
-            "caption": "Programas"
         }
+    },
+    "programs": {
+        "caption": "Programas"
     }
 }

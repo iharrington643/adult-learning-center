@@ -25,9 +25,9 @@
             "caption": "Student Handbooks:",
             "en": "Student Handbook - English",
             "es": "Student Handbook - Spanish"
-        },
-        "programs": {
-            "caption": "Programs"
         }
-    }
+    },
+    "programs": {
+        "caption": "Programs"
+     }
 }
