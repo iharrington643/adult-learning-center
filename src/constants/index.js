@@ -50,3 +50,18 @@ export const slides = [
         alt: "Image 4",
     },
 ];
+
+export const programTiles = [
+    {
+        key: "tile1",
+        src: "https://images.unsplash.com/photo-1543165796-5426273eaab3?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
+    },
+    {
+        key: "tile2",
+        src: "https://images.unsplash.com/photo-1758270704226-db897b180243?q=80&w=2831&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
+    },
+    {
+        key: "tile3",
+        src: "https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
+    }
+]
