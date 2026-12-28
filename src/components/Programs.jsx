@@ -1,4 +1,3 @@
-import Button from "./Button";
 import { useTranslation } from "react-i18next";
 
 const Programs = () => {
